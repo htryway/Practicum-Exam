@@ -140,6 +140,16 @@ app/src/main/
 
 ---
 
+## Screenshots Of The App
+<img width="300" alt="Splash Screen" src="https://github.com/user-attachments/assets/8fd3837d-38e0-478f-842a-a87607be7208" />
+<img width="300" alt="Main Screen" src="https://github.com/user-attachments/assets/2031448a-043f-4cdd-adfc-2adb0f79c5b0" />
+<img width="300" alt="Add Gear Screen" src="https://github.com/user-attachments/assets/4be1b12b-1dfc-44cb-9ca0-550731f9cc62" />
+<img width="300" alt="Detailed View Screen" src="https://github.com/user-attachments/assets/c626516d-9cb2-45af-95ed-f1664628bb20" />
+<img width="500" alt="Android Studio Overview" src="https://github.com/user-attachments/assets/280a79ee-9b6b-47a9-be69-fcff214c7c03" />
+
+
+
+
 ##  Assessment Checklist
 
 - [x] Kotlin source code with comments
