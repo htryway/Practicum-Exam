@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_add_gear.xml - Layout for the Add Gear Screen.
+    Contains input fields for:
+      - Item Name (EditText)
+      - Category (Spinner)
+      - Quantity (EditText - numeric input)
+      - Comments/Notes (EditText - multiline)
+    Save and Cancel buttons at the bottom.
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundDark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Screen Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎒 Add New Gear"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/accentGold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Label: Item Name -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Item Name *"
+            android:textColor="@color/textSecondary"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Input: Item Name -->
+        <EditText
+            android:id="@+id/etItemName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. Tent, Sleeping Bag, Torch"
+            android:textColor="@color/textPrimary"
+            android:textColorHint="@color/textSecondary"
+            android:backgroundTint="@color/accentGreen"
+            android:inputType="textCapSentences"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Label: Category -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Category *"
+            android:textColor="@color/textSecondary"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Spinner: Category Dropdown -->
+        <Spinner
+            android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="@color/accentGreen"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Label: Quantity -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Quantity *"
+            android:textColor="@color/textSecondary"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Input: Quantity (numeric only) -->
+        <EditText
+            android:id="@+id/etQuantity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. 2"
+            android:textColor="@color/textPrimary"
+            android:textColorHint="@color/textSecondary"
+            android:backgroundTint="@color/accentGreen"
+            android:inputType="number"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Label: Comments -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Comments / Notes"
+            android:textColor="@color/textSecondary"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Input: Comments (optional, multiline) -->
+        <EditText
+            android:id="@+id/etComments"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="e.g. Check batteries, waterproof"
+            android:textColor="@color/textPrimary"
+            android:textColorHint="@color/textSecondary"
+            android:backgroundTint="@color/accentGreen"
+            android:inputType="textMultiLine"
+            android:gravity="top"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Button: Save Gear -->
+        <Button
+            android:id="@+id/btnSaveGear"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="✅ Save to Pack"
+            android:textSize="16sp"
+            android:textColor="@color/backgroundDark"
+            android:backgroundTint="@color/accentGold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Button: Cancel -->
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Cancel"
+            android:textSize="15sp"
+            android:textColor="@color/textSecondary"
+            android:backgroundTint="@color/cardBackground" />
+
+    </LinearLayout>
+</ScrollView>

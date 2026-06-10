@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_main.xml - Layout for the Main Screen.
+    Features:
+      - App title header
+      - Total Items Packed display (updated by loop in MainActivity)
+      - "Add Gear" button to navigate to AddGearActivity
+      - "View Gear List" button to navigate to DetailedViewActivity
+    Uses Dark Mode / nature-themed colour palette.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/backgroundDark"
+    android:padding="24dp">
+
+    <!-- Header: App name -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌲 Campsite Commander"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/accentGold"
+        android:gravity="center"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your gear. Your adventure."
+        android:textSize="14sp"
+        android:textColor="@color/textSecondary"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Card: Total Items Packed -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/cardBackground"
+        android:padding="24dp"
+        android:gravity="center"
+        android:layout_marginBottom="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎒 ITEMS PACKED"
+            android:textSize="12sp"
+            android:textColor="@color/textSecondary"
+            android:letterSpacing="0.1" />
+
+        <!-- This TextView is updated programmatically in MainActivity.kt -->
+        <TextView
+            android:id="@+id/tvTotalItems"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Items Packed: 0"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/accentGreen"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+
+    <!-- Button: Add Gear -->
+    <Button
+        android:id="@+id/btnAddGear"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="+ Add Gear"
+        android:textSize="16sp"
+        android:textColor="@color/backgroundDark"
+        android:backgroundTint="@color/accentGold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Button: View Gear List -->
+    <Button
+        android:id="@+id/btnViewGear"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="📋 View Gear List"
+        android:textSize="16sp"
+        android:textColor="@color/accentGold"
+        android:backgroundTint="@color/cardBackground" />
+
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    themes.xml - App theme for Campsite Commander.
+    Extends Material Dark theme and overrides with nature-themed colours.
+    No action bar (fullscreen nature experience).
+-->
+<resources>
+    <style name="Theme.CampsiteCommander" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand colour: forest green -->
+        <item name="colorPrimary">@color/accentGreen</item>
+        <item name="colorPrimaryVariant">@color/backgroundDark</item>
+        <!-- Secondary accent: gold -->
+        <item name="colorSecondary">@color/accentGold</item>
+        <item name="colorSecondaryVariant">@color/accentGold</item>
+        <!-- Window/status bar background -->
+        <item name="android:windowBackground">@color/backgroundDark</item>
+        <item name="android:statusBarColor">@color/backgroundDark</item>
+        <!-- Text colours -->
+        <item name="android:textColorPrimary">@color/textPrimary</item>
+        <item name="android:textColorSecondary">@color/textSecondary</item>
+    </style>
+</resources>
